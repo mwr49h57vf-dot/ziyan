@@ -7,35 +7,35 @@ Suite: stable
 Codename: stable
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
-Date: Tue, 17 Nov 2026 09:43:50 +0000
+Date: Sun, 29 Nov 2026 11:24:32 +0000
 Description: ZiYan automation engine (APT repository)
 MD5Sum:
- ffb749a3d2c1095851a7e3566a3f56b1              474 main/binary-iphoneos-arm/Packages
- 36c39f5d23f9b0dbe4080b46b68e8819              366 main/binary-iphoneos-arm/Packages.gz
- 650e94da9d4f07d5ea49e4184ec3d2cf              428 main/binary-iphoneos-arm/Packages.xz
- a807c3e613ff2a6adf397bb6fe1263a9              356 main/binary-iphoneos-arm/Packages.zst
- ea7ba48a45ab85cb8425fc08de2fae92              489 main/binary-iphoneos-arm64/Packages
- 4194db6b56a7b72fae72af574671b9e2              373 main/binary-iphoneos-arm64/Packages.gz
- c51dd59eac04dd9c59faa88e7b0581a4              428 main/binary-iphoneos-arm64/Packages.xz
- 9b9664eb30d1da86fba088dbce816489              365 main/binary-iphoneos-arm64/Packages.zst
+ 66f5a345b2f3600bc4436baf9c8e7a80              447 main/binary-iphoneos-arm/Packages
+ 97746ae95afd0e57f3e9367cd23d34f6              356 main/binary-iphoneos-arm/Packages.gz
+ adab3ec155e824f907f327e00bb92081              408 main/binary-iphoneos-arm/Packages.xz
+ eb75c4b1b6b311d95addba69e58ed749              343 main/binary-iphoneos-arm/Packages.zst
+ ebe092cfe3b210384519ecca27b6f088              462 main/binary-iphoneos-arm64/Packages
+ 044e9ca92fdb81b0452bfeef03551486              358 main/binary-iphoneos-arm64/Packages.gz
+ 94bee84a54b28cc32d5a4c81e861b7d4              412 main/binary-iphoneos-arm64/Packages.xz
+ dc50ae262bb305249b56e270836e5e86              347 main/binary-iphoneos-arm64/Packages.zst
 SHA256:
- d4ae0a13fcb1b43df1d16cabc8fd84bdc62f68e58e45308f7184439b83192dee              474 main/binary-iphoneos-arm/Packages
- ae500e003fc3f6f872b4b8c6efb3a33392c1dcc51896fa2fb80162219263fd18              366 main/binary-iphoneos-arm/Packages.gz
- eb92344681d50776c86551ffd47bbd5ad91d6ab582f62e727c59519334ebc5a9              428 main/binary-iphoneos-arm/Packages.xz
- d1012ad5e79e528a342ed0a5f4b3d4ba2917200bcfd9c24b3bc3078c6f7e3588              356 main/binary-iphoneos-arm/Packages.zst
- 024d9867fd11125bd632bf414d774097f13c5ad74a36f5aea7947cede9f13cd2              489 main/binary-iphoneos-arm64/Packages
- 0d0d5f5d4f8525db29df5a90cf859a92249f2e9b9fdeec9255e7bb26de40bc5c              373 main/binary-iphoneos-arm64/Packages.gz
- 815ae77fb86c01629dac44d036ad512c481cdf13096f120c753e01beef86514e              428 main/binary-iphoneos-arm64/Packages.xz
- 13b723dde75ee535f3cd40975722394905b7400636785b009651789877bea768              365 main/binary-iphoneos-arm64/Packages.zst
+ bfafaaa816ee451bcf8fec8f17d1c5a86fcd774b64a3a780812a92eb51a97546              447 main/binary-iphoneos-arm/Packages
+ c06079c64cc17a09e10dd08adfc44a9efb5ab4090e95991c9e026294fc47e323              356 main/binary-iphoneos-arm/Packages.gz
+ 45592e470d3b2d1a4790f63a22b394dfa7fe44885a393f38a8c72bcab449ec51              408 main/binary-iphoneos-arm/Packages.xz
+ 9057e4170166779c018de8b7d2cb303c436767c4e93020dd17d7b7e3dd9520bb              343 main/binary-iphoneos-arm/Packages.zst
+ 0f266b0f5af3af42a905fa74ca6348bd997b2c711819bc0ce34b2f0f7741d624              462 main/binary-iphoneos-arm64/Packages
+ 616f582846d0a12b13f722f8989661d83e4dbb82c2268f469169396514ed7c74              358 main/binary-iphoneos-arm64/Packages.gz
+ 3b79d23c19cda3192ba401bdc9cf8a6137db69bd8f673bc058a8e22405927249              412 main/binary-iphoneos-arm64/Packages.xz
+ 53c508332fd03f93c8dca95c062f747971009ced6a93939b9098c44f934badbc              347 main/binary-iphoneos-arm64/Packages.zst
 
 -----BEGIN PGP SIGNATURE-----
 
-wsBzBAEBCAAdBQJq/CHXFiEE2r2Up0/geFDzKbyKxCUWXJcWV2oACgkQxCUWXJcW
-V2qxCwf/bSSSIAzHFQAFMv7UZONXA8qSsdL8f5GgtZZW2kZh9hzRuwmlRoNFkLS2
-7HbpCjYEM2Cxmbt25V3Km5k3ccWcuh4/y11DMOz2YzYak9F75y5cIhnJHfi76spd
-8bmTUp+sXqZXKPxH4ZPpascJtmrJncade62h0ybepNcTXvQFXzZLiIqmEKYO7QiC
-vMz9A/eRMP7/yXf46Hlepco9N306/1KNhTCgh7UudSuNZARhyEKfTZwIJiDfjerI
-F1groj8JK6SlQJoVQOPNcMsER2Ax46nJFuRs+Gn9ABpr9KjwQ8HuR+Q7drc510SZ
-kjmxgWWcYA3oNhdRUxpZ8ZP/MgJZBg==
-=GxLJ
+wsBzBAEBCAAdBQJrDDJmFiEE2r2Up0/geFDzKbyKxCUWXJcWV2oACgkQxCUWXJcW
+V2rfKAf/SJI6LWhqvzMKZoJjAavN9yOgS8B9XwT/8zN1PZgmE6/9y52AokBNxxEF
+SNsx2r6zAtjeuJq7dxDy+w0xQHpQhYDZOxbWJtD+OJCFR3WFE87JAHZk9Pin0y/g
+BUVdpGN5NsVUNtoEImLwId8FOyWXoQ4jsZtmTPxWz2LNIYTRY+n3RLtBYJ8W4G7I
+YFTEEi/W+4MNgGFvZAus233hRW6fMAm1SznlYXkAi7QLOPoD4YNrbrCkJqRo8rvU
+kXzEJFcs+uECobUae27u4PL5we4CEQb/KyoHlEDVyC8gTp862T5hKHVxQ6FxwBSz
+VsjBHRu17euC/EikjFvI+cKlvZ732Q==
+=lh0G
 -----END PGP SIGNATURE-----

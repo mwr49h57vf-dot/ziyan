@@ -1,0 +1,29 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: ZiYan
+Label: ZiYan
+Suite: stable
+Codename: stable
+Architectures: iphoneos-arm iphoneos-arm64
+Components: main
+Date: Wed, 02 Dec 2026 07:10:41 +0000
+Description: ZiYan automation engine (APT repository)
+MD5Sum:
+ 1a8903b26d8698cff33e225a5ed310a4              947 Packages
+ 466ecbeefb7e74244f925ebf6113f088              491 Packages.gz
+SHA256:
+ 062363e2a57f11d11ad89ac658f0036bbaebf92974092cbf243c2af9e068a2a5              947 Packages
+ 5111a2cf2564251a926a3e6bf1a2dbee01c623e370d4c68646ad557693e42a0a              491 Packages.gz
+
+-----BEGIN PGP SIGNATURE-----
+
+wsBzBAEBCAAdBQJrD8T2FiEE2r2Up0/geFDzKbyKxCUWXJcWV2oACgkQxCUWXJcW
+V2pohwf9E/iIGG31l2ohY6zHzwfFAAfRUDjJRdgovjJJK2AGxAwrjDlC2sU9r3PU
+S6j/Uz3ob/9IT5+rjylrRxp5vKfj9ZouOUZ9Sqku4n4R85yozYjiitpTk0DVDn7x
+WV/koZKRl+zP1kGE3jGfmJHBuWE58GHRf9sEaSZG2sCxn0Trd+MO1wTl7PrKFa8b
+8ZHX+P9qNMceQkWvXBBhE7KyVatbZ5Y4oKWBk5/G2osZl7EM5dDLdpU5TBkcGyBY
+HWrlqwAr8l2MHUg+lmnE/E0M+RK+0nWR/sDiDWkrest0l5h6mcztQI5Kni9UgnyQ
+qNpvmicks+lKoW8aQIdeZA+6SAwtpw==
+=xMg2
+-----END PGP SIGNATURE-----

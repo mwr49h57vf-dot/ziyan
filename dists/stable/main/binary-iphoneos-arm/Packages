@@ -1,14 +1,14 @@
 Package: com.ziyan.ziyan-rootful
 Name: ZiYan
-Version: 2.61
+Version: 2.63
 Architecture: iphoneos-arm
 Maintainer: ZiYan
-Installed-Size: 117044
-Depends: firmware (>= 13.0), mobilesubstrate, ncurses, xz, ncurses, xz
+Installed-Size: 115428
+Depends: firmware (>= 13.0), mobilesubstrate, ncurses, xz
 Section: Utilities
 Author: ZiYan
 Filename: pool/main/z/ziyan/ziyan-rootful.deb
-Size: 33541850
-MD5sum: 79c1b54202881c618832f273783bb1b0
-SHA256: 8a084e3305c934dde911994195e9c86fbaf8e8e8bdbf93bb203e47cf409d8229
+Size: 33695640
+MD5sum: a6d51ff514944dd03282ee59a4f87fda
+SHA256: 702e598bc0eb85bbe205bfdc0405de410dda9b96b329d364bceacaf23c77a761
 Description: ZiYan Rootful - for iOS 13-14 jailbreaks

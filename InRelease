@@ -7,23 +7,23 @@ Suite: stable
 Codename: stable
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
-Date: Wed, 02 Dec 2026 07:10:41 +0000
+Date: Fri, 04 Dec 2026 07:26:10 +0000
 Description: ZiYan automation engine (APT repository)
 MD5Sum:
- 1a8903b26d8698cff33e225a5ed310a4              947 Packages
- 466ecbeefb7e74244f925ebf6113f088              491 Packages.gz
+ dce8ff512de3031ef583f868d641f231              910 Packages
+ 59d8b9b9e78b2a349696c55d49c0c3fb              485 Packages.gz
 SHA256:
- 062363e2a57f11d11ad89ac658f0036bbaebf92974092cbf243c2af9e068a2a5              947 Packages
- 5111a2cf2564251a926a3e6bf1a2dbee01c623e370d4c68646ad557693e42a0a              491 Packages.gz
+ e289ce299a9303f9a3cd86194bf2abee5c596cd8511070f1674439153ba18ccb              910 Packages
+ 9eb483b3af8e01357a0b65ccc8ced0f03fc557ff3011aa7625b6f86bcf694fe5              485 Packages.gz
 
 -----BEGIN PGP SIGNATURE-----
 
-wsBzBAEBCAAdBQJrD8T2FiEE2r2Up0/geFDzKbyKxCUWXJcWV2oACgkQxCUWXJcW
-V2pohwf9E/iIGG31l2ohY6zHzwfFAAfRUDjJRdgovjJJK2AGxAwrjDlC2sU9r3PU
-S6j/Uz3ob/9IT5+rjylrRxp5vKfj9ZouOUZ9Sqku4n4R85yozYjiitpTk0DVDn7x
-WV/koZKRl+zP1kGE3jGfmJHBuWE58GHRf9sEaSZG2sCxn0Trd+MO1wTl7PrKFa8b
-8ZHX+P9qNMceQkWvXBBhE7KyVatbZ5Y4oKWBk5/G2osZl7EM5dDLdpU5TBkcGyBY
-HWrlqwAr8l2MHUg+lmnE/E0M+RK+0nWR/sDiDWkrest0l5h6mcztQI5Kni9UgnyQ
-qNpvmicks+lKoW8aQIdeZA+6SAwtpw==
-=xMg2
+wsBzBAEBCAAdBQJrEmsUFiEE2r2Up0/geFDzKbyKxCUWXJcWV2oACgkQxCUWXJcW
+V2pb6Qf/c0PC5It7xR5ERJBxzXEQV9RGsdWJTAWzSwrwGOGfDYckOG0kOv1FyjU7
+YqOqxXtCRRpjg5MUhkGQyFCgDm/kPV8teO5YQ0nPQt1m3C8vlHvW9VFwZbbLeuxY
+2qDE803M4Yani2MfeYqof7+kNXEIogumXfcf3IoJwavBKRmt05NjWg4PK8Xxg1GF
+BfjTFLbIIzcUiytJJn2tea1wm8wcY9yHO66BBhMnWx5MK0jbcwHAWkB6s9HEJRkA
+Z4eHn6XmFj2p069OEMaPKUXerXOAaujDFd9QVfkmV57wtixNGXekb+MaxpO2lu17
+WFydUAoSaf3IygDywvz69/+iJR6Ajw==
+=S5le
 -----END PGP SIGNATURE-----

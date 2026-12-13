@@ -4,15 +4,15 @@ Suite: stable
 Codename: stable
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
-Date: Sun, 13 Dec 2026 00:46:11 +0000
+Date: Sun, 13 Dec 2026 00:46:20 +0000
 Description: ZiYan automation engine (APT repository)
 MD5Sum:
- d41d8cd98f00b204e9800998ecf8427e                0 Packages
- a900f8ef3ec7c46aa4288521c8cd1763               29 Packages.gz
- 8dc5aea5b03dff8595f096f9e368e888               32 Packages.xz
- 7599de72367c754250f904705c4f8322                9 Packages.zst
+ 7ed0325b2eb0993041391aa437f62f05             1090 Packages
+ 8f8b93d8b70a41d6deb0dc22f8aa9751              527 Packages.gz
+ a420c7649a4071260122d402058dd487              584 Packages.xz
+ 5e5b274028302d51f7cf3b7452069b75              507 Packages.zst
 SHA256:
- e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 Packages
- fd52d7c45d6a671f344339a8bef38e95d2dd46ceec6759f2fe5e848eb29710e6               29 Packages.gz
- 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275               32 Packages.xz
- 6fb8543883dafcc2ed0934866b8b3f775231f5b0933add08bf502e9e84944cbd                9 Packages.zst
+ 3cba1179c1ad2b52169b60c78152aae409ec3cc2e830ab78e5f03c9346305084             1090 Packages
+ 60daecaaac988668d77ea7cdf6f7f9a4b909ea547286ac06b590edabf9bd2e97              527 Packages.gz
+ 258cfcdb662124705b5533fd1d90bd994d58f99036c4c3831b0e2d4d31352314              584 Packages.xz
+ 9af6c6f203a91d280ca6e653b189fcd063e4828c769bb9241d4da0a28d4b9890              507 Packages.zst

@@ -1,0 +1,35 @@
+Package: com.ziyan.ziyan-rootful
+Name: ZiYan
+Version: 2.80
+Architecture: iphoneos-arm
+Maintainer: ZiYan
+Installed-Size: 112276
+Depends: firmware (>= 13.0), mobilesubstrate, ncurses, xz
+Conflicts: com.ziyan.ziyan
+Replaces: com.ziyan.ziyan
+Provides: com.ziyan.ziyan
+Section: Utilities
+Author: ZiYan
+Filename: pool/main/z/ziyan/ziyan-13-14-2.80-rootful.deb
+Size: 33335638
+MD5sum: 6213caaebd20ea67291fa6d84a97e2f9
+SHA256: 031dfd33a250e772dec376466f3e205cd2f8939ce0e6ebe8cc2000ae6432605a
+Description: ZiYan Rootful - for iOS 13-14 jailbreaks
+
+Package: com.ziyan.ziyan-rootless
+Name: ZiYan
+Version: 2.80
+Architecture: iphoneos-arm64
+Maintainer: ZiYan
+Installed-Size: 111696
+Depends: firmware (>= 15.0), ellekit, libncursesw6, liblzma5
+Conflicts: com.ziyan.ziyan
+Replaces: com.ziyan.ziyan
+Provides: com.ziyan.ziyan
+Section: Utilities
+Author: ZiYan
+Filename: pool/main/z/ziyan/ziyan-15-16-2.80-rootless.deb
+Size: 33208680
+MD5sum: 7def81a3512e4b0a3916185e45ddf363
+SHA256: d393fd6985a1c71ba08e5586013ec1a41717f159db4de5b8af45fe96c985ccf4
+Description: ZiYan Rootless - for iOS 15+ rootless jailbreaks

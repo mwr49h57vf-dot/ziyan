@@ -1,0 +1,17 @@
+Package: com.ziyan.ziyan-rootless
+Name: ZiYan
+Version: 2.81
+Architecture: iphoneos-arm64
+Maintainer: ZiYan
+Installed-Size: 111700
+Depends: firmware (>= 15.0), ellekit, libncursesw6, liblzma5
+Conflicts: com.ziyan.ziyan
+Replaces: com.ziyan.ziyan
+Provides: com.ziyan.ziyan
+Section: Utilities
+Author: ZiYan
+Filename: pool/main/z/ziyan/ziyan-15-16-2.81-rootless.deb
+Size: 33614230
+MD5sum: ea9c6dc821aa79b88ef09c56c5305bd7
+SHA256: 2e9ba8831af7fad3ac22112cb372e918e9b02a5fb733e0f57703aac1f3dfdb92
+Description: ZiYan Rootless - for iOS 15+ rootless jailbreaks
